@@ -1,5 +1,5 @@
 {
-  "name": "idurar-erp-crm",
+  "name": "lekha-jokha-erp-crm",
   "version": "4.1.0",
   "engines": {
     "npm": "10.2.4",
@@ -10,6 +10,7 @@
     "dev": "nodemon src/server.js --ignore public/",
     "production": "NODE_ENV=production",
     "setup": "node src/setup/setup.js",
+    "seed": "node src/setup/seed.js",
     "upgrade": "node src/setup/upgrade.js",
     "reset": "node src/setup/reset.js"
   },
@@ -48,8 +49,8 @@
     "@": "src"
   },
   "main": "server.js",
-  "author": "IDURAR",
-  "email": "hello@idurarapp.com",
+  "author": "Lekha Jokha",
+  "email": "hello@lekhajokha.com",
   "license": "Fair-code License",
   "repository": {
     "type": "git",

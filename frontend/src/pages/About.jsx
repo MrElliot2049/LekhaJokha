@@ -7,7 +7,7 @@ const About = () => {
   return (
     <Result
       status="info"
-      title={'IDURAR'}
+      title={'Lekha Jokha'}
       subTitle={translate('Do you need help on customize of this app')}
       extra={
         <>
